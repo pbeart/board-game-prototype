@@ -1,0 +1,20 @@
+Seems like innocents with rightmost traitor cards would always stall, they need some incentive to keep things moving otherwise no game movement.
+Started everyone on 5 vitality
+
+Lots of "nothing happens" tiles. also concerned that randomness might cause totally closed off map to develop, lose opportunity to keep interrogating. this is not necessarily catastrophic but re point 1 it creates the same problem i.e. no progress. Need something to push game forward
+ACTION: fewer nothing rooms. more rooms with items
+
+Revolver too good
+ACTION: nerf revolver
+
+Bad situation where, if traitor already turned over a mole card, them failing an interrogation deliberately means they must be a traitor (i.e. they ought to be enthusiastic)
+Too few identity cards
+
+No attrition killing off the good guys: TTT it's randomly killing, because it's fun. in werewolf it's voting out every night mandatorily
+
+
+In big summary:
+No nice gradual increasing of suspicion (really) - not obvious that the identity overturning works well. 
+Probably need hidden missions (e.g. kill player to your left) - way to combine this with identity overturning?
+Probably good to require some kind of item to carry out the interrogations
+Big big question is how to attrit players. Hidden missions could do it, but hard to make them actually result in attrition

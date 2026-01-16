@@ -1,0 +1,2 @@
+[version]="v0.0.1"
+BORDER= MARK, #999999, 0.08, CROSSDOT, #808080, 0.15, 0

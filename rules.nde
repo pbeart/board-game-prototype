@@ -1,0 +1,20 @@
+;LINKFONT=ON
+UNIT=CM
+
+CARDS=1
+CARDSIZE=18,26.7
+PAGE=21,29.7,PORTRAIT,H
+INCLUDE=common.txt
+DUPLEX=1,2
+PRINT= DUPLEX
+VISUAL=, 10, 10
+<FRAME_WHOLE>=0%,0%,100%,98%
+
+<FRAME_METADATA>=0%,98%,100%,2%
+htmlimage=1,"(WITNESS)",art\tileicon_witness.png,0.6,0.6,PM
+htmlimage=1,"(ITEM)",art\tileicon_item.png,0.6,0.6,PM
+HTMLFILE=1, "rules.html", <FRAME_WHOLE>, #FFFFFF, 0,
+FONT=Arial,9,,#000000,#DDDDDD
+; footer
+TEXT=1, [version], <FRAME_METADATA>, LEFT, BOTTOM
+ENDVISUAL

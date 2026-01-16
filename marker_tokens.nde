@@ -1,0 +1,29 @@
+LINKFONT=ON
+LINKMULTI=repeat
+UNIT=CM
+CARDSIZE=2,2
+
+LINK="C:\Users\verya\Board Games\Betrayal and ONUW and Among Us\sheet.xlsx!tokens"
+
+PAGE=21,29.7,PORTRAIT,H
+INCLUDE=common.txt
+DUPLEX=1-{(SourceImage)},1-{(SourceImage)}
+PRINT= DUPLEX
+VISUAL=, 10, 10
+<FRAME_METADATA>=50%,0%,50%,10%
+
+<FRAME_WHOLECARD>=0%,0%,100%,100%
+
+
+;IMAGE=LABELRANGE([HASITEM],=Y),"art/pick_up_item.png",<FRAME_ITEM>,0,P
+
+;IMAGE=LABELRANGE([HASWITNESS],=Y),"art/witness.png",<FRAME_WITNESS>,0,P
+IMAGE="1-{(SourceImage)}","art\[SourceImage]",<FRAME_WHOLECARD>,0
+
+
+FONT=Arial,6,,#FFFFFF,#000000
+; footer
+
+TEXT="1-{(SourceImage)}", [version], <FRAME_METADATA>, LEFT, TOP
+
+ENDVISUAL
